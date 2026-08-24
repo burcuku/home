@@ -37,7 +37,7 @@ At TU Delft, I lead and take supervisory role in several research teams and proj
 ## News: 
 
 
-* Looking forward to welcoming you at [DEBT'26](https://2026.ecoop.org/home/debt-2026), the 4th Workshop on Future Debugging Techniques, colocated with [ECOOP'26](https://2026.ecoop.org/), on June 29 - July 3, in Brussels, Belgium. Check out the website for the accepted papers and the program.
+* Delighted to have co-chaired [DEBT'26](https://2026.ecoop.org/home/debt-2026), the 4th Workshop on Future Debugging Techniques, colocated with [ECOOP'26](https://2026.ecoop.org/), on June 29 - July 3, in Brussels, Belgium. Check out the website for the accepted papers and the program.
 
 * Delighted to have co-chaired [FORTE'26](https://www.discotec.org/2026/forte), the 46th International Conference on Formal Techniques for Distributed Objects, Components, and Systems, as part of [DisCoTec'26 - International Federated Conference on Distributed Computing Techniques](https://www.discotec.org/2026/), which took place on June 8-12, in beautiful Urbino 🏰, Italy. Many thanks to my fellow organizers, speakers, and attendees for a fantastic event! 
 

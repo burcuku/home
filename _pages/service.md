@@ -25,6 +25,7 @@ nav_order: 5
 
 ## Program Committees:
 
+* [FSE'27](https://conf.researchr.org/home/fse-2027), 35th Symposium on the Foundations of Software Engineering (FSE ’27).
 * [ICSE'27](https://conf.researchr.org/home/icse-2027), 49th International Conference on Software Engineering.
 * [SEFM'26](https://sefm-conference.github.io/2026/), 24th edition of the International Conference on Software Engineering and Formal Methods.
 * [OOPSLA'26](https://conf.researchr.org/track/splash-2026/oopsla-2026), Int. Conf. on Object-Oriented Programming Systems, Languages, and Applications 
@@ -66,10 +67,11 @@ nav_order: 5
 
 ## Editorship:
 
-* Guest editor, **Formal Methods and System Design (FMSD)** Special Issue for Computer Aided Verification (CAV'23), guest editing with Sebastian Junges, with editors Akash Lal and Constantin Enea.
+* Guest editor, **Formal Methods and System Design (FMSD)** Special Issue for Computer Aided Verification (CAV'23), guest editor with Sebastian Junges, with editors Akash Lal and Constantin Enea.
 
 
 ## Reviewer for journals/manuscripts:
+* Transactions on Software Engineering and Methodology (TOSEM), 2026
 * The Art, Science, and Engineering of Programming, Volume 9, 2024
 * Transactions on Software Engineering and Methodology (TOSEM), 2022
 * Journal of Systems & Software, Elsevier, 2022
