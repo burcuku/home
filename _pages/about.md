@@ -13,7 +13,7 @@ profile:
     <p>Office: 28.1.W660, TU Delft</p>
     
 selected_papers: false # includes a list of papers marked as "selected={true}"
-news_limit: 5 # number of news items shown before the "Show more" button; remove to show all
+news_limit: 6 # number of news items shown before the "Show more" button; remove to show all
 ---
 
 
@@ -37,14 +37,19 @@ At TU Delft, I lead and take supervisory role in several research teams and proj
 
 ## News: 
 
+* Congratulations to [Luan Li](), our PhD student with [Annibale Panichella](https://apanichella.github.io/) for receiving [Ripple's Bug Bounty Award]([https://www.tudelft.nl/2023/ewi/st/levin-winter-and-florena-buse-win-ripple-bug-bounty-award](https://ripple.com/legal/bug-bounty/)) for the bug he discovered and analyzed in the implementation of the XRP Ledger! 🎉👏  Stay tuned, we'll make his fault injection testing algorithm for Byzantine fault tolerant systems soon! 🚀
+
+* I serve in the PCs of [CAV'27](https://conferences.i-cav.org/2027/), [ICSE'27](https://conf.researchr.org/home/icse-2027), and [FSE'27](https://conf.researchr.org/home/fse-2027).
+
+* Excited to co-chair [<Programming 2027>, The International Conference on the Art, Science, and Engineering of Programming](https://2027.programming-conference.org/) together with [Tomas Petricek](http://tomasp.net/). <Programming 2027> will take place in Kyoto, Japan, 15-19 March 2027. 
+
+* Participated in the [Lorentz Workshop on Reliable Software by Construction](https://www.lorentzcenter.nl/reliable-software-by-construction.html), 5–9 October, Lorentz Center, Leiden, Netherlands.
 
 * Delighted to have co-chaired [DEBT'26](https://2026.ecoop.org/home/debt-2026), the 4th Workshop on Future Debugging Techniques, colocated with [ECOOP'26](https://2026.ecoop.org/), on June 29 - July 3, in Brussels, Belgium. Check out the website for the accepted papers and the program.
 
 * Delighted to have co-chaired [FORTE'26](https://www.discotec.org/2026/forte), the 46th International Conference on Formal Techniques for Distributed Objects, Components, and Systems, as part of [DisCoTec'26 - International Federated Conference on Distributed Computing Techniques](https://www.discotec.org/2026/), which took place on June 8-12, in beautiful Urbino 🏰, Italy. Many thanks to my fellow organizers, speakers, and attendees for a fantastic event! 
 
 * 🎓 🎉 Happy to share that I've been promoted to Associate Professor at TU Delft! Grateful to my colleagues, students, and collaborators who've made this journey so rewarding. I look forward to building on my research and teaching in this new role 🚀
-
-* I will serve in the PCs of [ICSE'27](https://conf.researchr.org/home/icse-2027) and, [FSE'27](https://conf.researchr.org/home/fse-2027).
 
 <!--
 * Looking forward to your attendance at [FORTE'26, the 46th International Conference on Formal Techniques for Distributed Objects, Components, and Systems](https://www.discotec.org/2026/forte). FORTE'26 will take place as part of [DisCoTec'26 - International Federated Conference on Distributed Computing Techniques](https://www.discotec.org/2026/), June 8-12, Urbino, Italy. Check out the website for the accepted papers and the program. -->

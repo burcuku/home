@@ -23,7 +23,10 @@ nav_order: 4
   6-10 November 2023, Eindhoven University of Technology, The Netherlands.    
   **Keynote:** *”Randomized Testing of Distributed Systems”*
 
-### Invited Symposium, Workshop, and Research Talks:
+### Invited Seminars, Symposium, Workshop, and Research Talks:
+
+* [Lorentz Workshop on Reliable Software by Construction](https://www.lorentzcenter.nl/reliable-software-by-construction.html)   
+Lorentz Center. 5 - 9 October. Leiden, Netherlands.
 
 * [FMT (Formal Methods and Tools) Group Colloquium](https://www.utwente.nl/en/eemcs/fmt/), University of Twente. 26 March 2026. Enschede, Netherlands.
 
@@ -54,29 +57,24 @@ nav_order: 4
 
 * [AptosLabs](https://aptoslabs.com/), Internal Seminar, 1 December 2023. Online.
 
-<!-- 
 * [Dagstuhl Seminar 23441: Ensuring the Reliability and Robustness of Database Systems.](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/23441)   
 	29 October - 3 November 2023, Schloss Dagstuhl, Wadern, Germany.
 
 * [Dagstuhl Seminar 23112: Unifying Formal Methods for Trustworthy Distributed Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/23112)   
 	12-15 March 2023, Schloss Dagstuhl, Wadern, Germany.
---> 
 
 * [SUMO (SUpervision of large MOdular and distributed systems) Research Group Seminar](https://www.irisa.fr/sumo/)   
 	Inria Rennes Bretagne-Atlantique Research Center and IRISA lab, 01.2023, France (Hybrid). 9 January 2023.
-		
-<!--	
+			
 * [Dagstuhl Seminar 22492: Formal Methods and Distributed Computing: Stronger Together](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/22492)  
 	4-9 December 2022, Schloss Dagstuhl, Wadern, Germany.
---> 
 	
 * [Adyen](https://www.adyen.com/knowledge-hub/taking-onboarding-and-upskilling-to-the-next-level) Internal Tech Talks, 9 February 2022.	
 		
 * [SEN'21 Symposium](https://www.sen-symposium.nl/), National Symposium on Software engineering (SEN), 18-19 February 2021, online.
 
-<!-- * [Dagstuhl Seminar 21442: Ensuring the Reliability and Robustness of Database Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/21442)      
+* [Dagstuhl Seminar 21442: Ensuring the Reliability and Robustness of Database Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/21442)      
 	1-4 November 2021, Schloss Dagstuhl, Wadern, Germany.
--->
 
 * [FMT (Formal Methods and Tools) Group Colloquium](https://www.utwente.nl/en/eemcs/fmt/), University of Twente. 1 July 2021.
 
@@ -94,8 +92,7 @@ nav_order: 4
 ### Invited Tutorials at Graduate Schools
 
 * [DARE'25:  Summer School on Distributed and Replicated Environments](https://soft.vub.ac.be/dare23/).  
-	*Invited tutorial*, 8-12 September 2025, the NOVA School of Science and Technology, Portugal.	
-	
+	*Invited tutorial*, 8-12 September 2025, the NOVA School of Science and Technology, Portugal.		
 * [VLDB SS'25: Very Large Databases (VLDB) Summer School](https://vldb.org/summerschool/).  
 	*Invited tutorial*, 28-31 July 2025,  University of Wroclaw, Wroclaw, Poland.
 
@@ -105,6 +102,7 @@ nav_order: 4
 * [STV'23: Second Summer School on Security Testing and Verification](https://cybersecurity-research.be/summer-school-on-security-testing-and-verification-2023)  
 	*Invited tutorial*, 13-15 September 2023, Vrije Universiteit Brussel (VUB), Brussels, Belgium.
 
+<!-- 
 ### Invited Seminars
 
 
@@ -127,7 +125,7 @@ nav_order: 4
   Joint DwE Track of [ISSTA/ECOOP'21](https://conf.researchr.org/home/ecoop-issta-2021), the 30th Int. Symposium on Software Testing and Analysis (ISSTA'21) and the 35th European Conf. on Object-Oriented Programming (ECOOP'21).
 16 July 2021. Online.
 
-
+-->
 
 
 ### Interviews at Press:
