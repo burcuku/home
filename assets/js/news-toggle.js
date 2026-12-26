@@ -1,4 +1,4 @@
-// Collapses the news list on the about page to its most recent items and adds a "show more" button.
+// Shows the most recent news items on the about page; each click on "Show more" reveals the next batch.
 // The list stays fully visible when JavaScript is off.
 (function () {
   const script = document.currentScript;
@@ -15,28 +15,31 @@
       last = el;
     }
   }
-  const older = items.slice(limit);
-  if (older.length === 0) return;
+  if (items.length <= limit) return;
 
   const button = document.createElement("button");
   button.type = "button";
   button.className = "news-toggle";
+  let shown;
 
-  function setExpanded(expanded) {
-    older.forEach((item) => {
-      item.hidden = !expanded;
+  function show(count) {
+    shown = Math.min(count, items.length);
+    items.forEach((item, i) => {
+      item.hidden = i >= shown;
     });
-    button.setAttribute("aria-expanded", String(expanded));
-    button.textContent = expanded ? "Show less" : "Show more";
+    button.textContent = shown < items.length ? "Show more" : "Show less";
   }
 
   button.addEventListener("click", () => {
-    const expand = button.getAttribute("aria-expanded") !== "true";
-    setExpanded(expand);
-    // After collapsing, the reader would otherwise be left far below the list.
-    if (!expand) button.scrollIntoView({ block: "center" });
+    if (shown < items.length) {
+      show(shown + limit);
+    } else {
+      show(limit);
+      // After collapsing, the reader would otherwise be left far below the list.
+      button.scrollIntoView({ block: "center" });
+    }
   });
 
-  setExpanded(false);
+  show(limit);
   last.after(button);
 })();
