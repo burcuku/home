@@ -37,7 +37,7 @@ At TU Delft, I lead and take supervisory role in several research teams and proj
 
 ## News: 
 
-* Congratulations to [Luan Li](), our PhD student with [Annibale Panichella](https://apanichella.github.io/) for receiving [Ripple's Bug Bounty Award]([https://www.tudelft.nl/2023/ewi/st/levin-winter-and-florena-buse-win-ripple-bug-bounty-award](https://ripple.com/legal/bug-bounty/)) for the bug he discovered and analyzed in the implementation of the XRP Ledger! 🎉👏  Stay tuned, we'll make his fault injection testing algorithm for Byzantine fault tolerant systems soon! 🚀
+* Congratulations to [Luan Li](), our PhD student with [Annibale Panichella](https://apanichella.github.io/) for receiving [Ripple's Bug Bounty Award](https://ripple.com/legal/bug-bounty/) for the bug he discovered and analyzed in the implementation of the XRP Ledger! 🎉👏  Stay tuned, we'll make his fault injection testing algorithm for Byzantine fault tolerant systems available soon! 🚀
 
 * I serve in the PCs of [CAV'27](https://conferences.i-cav.org/2027/), [ICSE'27](https://conf.researchr.org/home/icse-2027), and [FSE'27](https://conf.researchr.org/home/fse-2027).
 
