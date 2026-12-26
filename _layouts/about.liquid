@@ -39,6 +39,9 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+    {% if page.news_limit %}
+      <script src="{{ '/assets/js/news-toggle.js' | relative_url | bust_file_cache }}" data-limit="{{ page.news_limit }}"></script>
+    {% endif %}
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}

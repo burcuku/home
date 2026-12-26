@@ -13,6 +13,7 @@ profile:
     <p>Office: 28.1.W660, TU Delft</p>
     
 selected_papers: false # includes a list of papers marked as "selected={true}"
+news_limit: 5 # number of news items shown before the "Show more" button; remove to show all
 ---
 
 
